@@ -1,0 +1,2 @@
+Şansımı Seveyim, 2017 yılında çıkan yerli yapım bir filmdir. İndir Ninja sitemizden 1080p ve 720p kalitesinde MP4 ve MKV formatında tek link olarak SANSÜRSÜZ olarak indirip izleyebilirsiniz. İzlemenizi tavsiye ederiz.
+[şansımı seveyim sansürsüz indir](http://indir.ninja/filmler/sansimi-seveyim-2017-720p-sansursuz-indir-izle/)
